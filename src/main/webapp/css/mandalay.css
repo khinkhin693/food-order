@@ -1,0 +1,510 @@
+@charset "UTF-8";
+.nav-item-hover ul li a {
+    text-decoration: none; /*underline ဖြုတ် */
+    font-size: 16px; 
+    font-weight: normal; /*font အထူ */
+    color: grey; /*nav links တွေရဲ့ အရောင် */
+}
+.nav-item-hover ul li a:hover {
+    color: #fa921e; /*nav links တွေရဲ့ အရောင် */
+}
+
+.custom-border-btn {
+    border: 2px solid #fa921e;  /* ဘောင်အရောင်နှင့် အထူ */
+    border-radius: 8px;      /* ဘောင် လှည့်ထားမှု */
+    padding: 6px 12px;       /* button အတွင်း spacing */
+    color: #000;             /* စာအရောင် */
+    text-decoration: none;   /* underline ဖျက် */
+    transition: all 0.3s;    /* hover animation */
+}
+
+.nav-item-hover ul li a.custom-border-btn:hover {
+    background-color: #2d2d2d;
+    color: #fff;
+}
+
+/*----------------cover2page----------------*/
+.cover2pageMain {
+    width: 80%; /* width 80% ပေါ်မယ်။ */
+    margin: 0 auto;   /* center horizontally */
+}
+.cover2page {
+  display: flex;
+  align-items: center;   /* အထက်အောက် အလယ်တည့်တည့် */
+  justify-content: center;
+  gap: 20px;             /*စာနဲ့ ပုံကြားအကွာဝေး */
+  flex-wrap: wrap;       /* လိုက်လျောညီထွေဖြစ်ဖို့ ဆိုဒ်သေးရင် */
+  padding-top: 50px;
+}
+
+.cover2page .campus {
+  flex: 1;               /* text take half */
+  min-width: 280px;      /* စာပုံ minWidth သတ်မှတ်တာ */
+}
+
+.cover2page .coverFood {
+  flex: 1;               /* image take half */
+  text-align: center;    /* center the image */
+}
+
+.cover2page .coverFood img {
+  max-width: 100%;       /* responsive image */
+  height: auto;
+}
+
+.cover2pageHP h2 {
+    font-size: 50px; /* cover H2 font size*/
+    font-weight: bold; /*font weight: bold*/
+}
+
+.cover2pageHP p {
+    font-size: 16px; /* cover H2 font size*/
+    color:  #5b5b59;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+.cover2pageHP a{
+    margin-left: 50px;
+}
+.cover2pageLink {
+  display: inline-flex; /* တန်းလိုက်ပေါ်မယ် */
+  align-items: center;  /* အလယ်တည့်တည့်ပေါ်ချင်တာ */
+  gap: 8px;             /* icon နဲ့ စာကြား spacing */
+  text-decoration: none; /* အောက်မျဉ်သား မလိုချင် */
+  color: #333;          /* စာအရောင် */
+  font-weight: 600;     /* ဖောင့်ဆိုဒ် */
+}
+
+.cover2pageLink i {
+  color: #fa921e; /* အရောင် */
+  border-radius: 50%;      /* make it circle */
+  width: 36px;         /* fixed width */
+  height: 36px;        /* fixed height, same as width for perfect circle */
+  font-size: 12px;         /* icon size */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3); /* x-offset, y-offset, blur, color */
+}
+.cover2pageLink i:hover {
+  background-color: #2d2d2d; /* အရောင် */
+  color: white;
+  border-radius: 50%;      /* make it circle */
+  width: 36px;         /* fixed width */
+  height: 36px;        /* fixed height, same as width for perfect circle */
+  font-size: 12px;         /* icon size */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3); /* x-offset, y-offset, blur, color */
+}
+
+.cover2pageBtn1 {
+    background-color:  #ffffff;
+    color: rgb(0, 0, 0);
+    border-color: white;
+    border: 1px solid white;
+    border-radius: 10px;
+    padding: 5px 20px 5px 20px;
+    box-shadow: none;
+}
+
+.cover2pageBtn1:hover {
+    background-color:  #2d2d2d;
+    color: white;
+}
+.line {
+    margin-top: 50px;
+}
+.Counting {    
+    display: flex;
+    gap: 30px;
+}
+
+/* Mobile layout (stacked) */
+@media (max-width: 768px) {
+  .cover2page {
+    flex-direction: column;  /* stack text on top, image below */
+    text-align: center;      /* center align text */
+  }
+  .cover2pageHP h2{
+    font-size: 25px;
+  }
+  .cover2pageHP .fresh1 {
+    width: 100px;
+    height: 40px;
+  }
+}
+
+/*--===================== Choose distnation ==================--*/
+.distnation {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px; /* box ကြားအကွာ */
+    margin-bottom: 80px;
+}
+
+.distnation h1{
+    text-align: center;
+    margin-top: 50px;
+}
+.distnation p{
+    text-align: center;
+}
+.sub-pic {
+    border: 2px solid #fa921e;
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+    transition: all 0.3s;
+    margin: 0 3px; /* horizontal spacing */
+}
+
+.sub-pic:hover {
+    background-color: #2d2d2d;   /* hover background */
+    color: #fff;                  /* hover စာအရောင် */
+    border-color: #2d2d2d;
+}
+/*--=================== Main - distnation ကြား ===============--*/
+.sliter{
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+.distnationIcon {
+    font-size: 25px;
+}
+
+/*--===================== Choose distnation ==================--*/
+.distnationIcon p{
+    font-size: 16px;
+}
+
+/*---animated--*/
+
+
+/*--===================== Location ==================--*/
+.location {
+    margin-top: 50px;
+    display: flex;
+    text-align: center;
+}
+
+/*--============ Choose Your Favourite Food =========--*/
+/* Default hidden and slight downward position */
+.All .col-md-3 {
+    opacity: 0;
+    transform: translateY(30px); /* အောက်ကနေစတင် */
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+
+/*--=====================  Popular shop ==================--*/
+/* Default hidden for animation */
+#mapCol {
+    opacity: 0;
+}
+
+/*=====================  Healthy ==================-*/
+.health-page {
+  text-align: center;
+  padding: 0px 20px;
+  padding-bottom: 50px;
+  background: #f9f9f9;
+}
+.right-image {
+  border-radius: 10px;
+  border: 5px solid white;
+  width: 40%;
+  height: 50%;
+  animation: rotateInfinite 5s linear infinite; /* 5s တစ်ခုအပြီး loop */
+}
+
+@keyframes rotateInfinite {
+  0% { transform: rotate(0deg); }
+  50% { transform: rotate(10deg); }  /* 10° အနားညာ */
+  100% { transform: rotate(0deg); }
+}
+
+.health-page-2pages {
+    margin-top: 30px;
+}
+
+.health-features .feature i {
+  flex-shrink: 0; /* icon size မပြောင်း */
+}
+.health-features .feature h5 {
+  margin: 0;
+  font-weight: bold;
+}
+.health-features .feature p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* Default hidden and smooth zoom */
+#leftColText {
+    opacity: 0;
+    transform: scale(0.8); /* စတင်မှာ လေးစား zoom out */
+    transition: opacity 1s ease, transform 1s ease; /* smooth effect */
+}
+
+
+
+/*---------- Delivery -----------*/
+.Delivery {
+  margin-top: 80px;
+}
+
+
+/* Default hidden for animation */
+#leftCol, #rightCol {
+    opacity: 0;
+}
+/*=====================  Footer ==================*/
+.footer-page {
+    background-color: #222; /* နက်ပြာ */
+    color: #fff;
+    padding: 50px 60px 20px 60px;
+    border-top-left-radius: 40% 20px;  
+    border-top-right-radius: 40% 20px;
+}
+
+.footer-page h3{
+  padding-top: 50px;
+  padding-bottom: 20px;
+  font-size: 25px;
+}
+.footer-page p{
+  color: #b6b6b5;
+}
+.footer-page a {
+    color: #fff; /* link color ဖြူ */
+    text-decoration: none;
+}
+
+.footer-page a:hover {
+    color: #ff6600; /* link hover အရောင် */
+}
+
+.footer-page i {
+    margin-right: 10px; /* icon spacing */
+    color: #fff;
+}
+.contacts{
+  display: flex;
+}
+
+.contact-no {
+  display: block;
+}
+
+.footer-icon i {
+  background-color: white;
+  color: #fa921e; /* အရောင် */
+  border-radius: 50%;      /* make it circle */
+  width: 30px;         /* fixed width */
+  height: 30px;        /* fixed height, same as width for perfect circle */
+  font-size: 15px;         /* icon size */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+}
+.footer-icon i:hover {
+  background-color: #fa921e;
+  color: white; /* အရောင် */
+  border-radius: 50%;      /* make it circle */
+  width: 30px;         /* fixed width */
+  height: 30px;        /* fixed height, same as width for perfect circle */
+  font-size: 15px;         /* icon size */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+/*-----Col2------*/
+.menus-list ul {
+    list-style: none; /* bullet ဖျောက် */
+    padding: 0;
+    margin: 0;
+}
+
+.menus-list ul li {
+    position: relative;
+    padding-left: 20px; /* မြှားအတွက် နေရာ */
+    margin-bottom: 8px; /* စာကြားအကွာ */
+}
+.menus-list ul li a{
+  color: #b6b6b5;
+}
+
+.menus-list ul li::before {
+    content: "\f105"; /* Font Awesome right arrow (fa-angle-right) */
+    font-family: "Font Awesome 6 Free"; /* သင်သုံးနေတဲ့ version */
+    font-weight: 900; /* solid weight အတွက်လိုတယ် */
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: #f87b28; /* မြှားအရောင် */
+}
+
+
+
+/*-----Col3------*/
+.contact-list ul {
+    list-style: none; /* bullet ဖျောက် */
+    padding: 0;
+    margin: 0;
+}
+
+.contact-list ul li {
+    position: relative;
+    padding-left: 20px; /* မြှားအတွက် နေရာ */
+    margin-bottom: 8px; /* စာကြားအကွာ */
+}
+.contact-list ul li a{
+  color: #b6b6b5;
+}
+
+.contact-list ul li::before {
+    font-family: "Font Awesome 6 Free"; /* သင်သုံးနေတဲ့ version */
+    font-weight: 900; /* solid weight အတွက်လိုတယ် */
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: #f87b28; /* မြှားအရောင် */
+}
+.footer-icon {
+  display: flex;
+  margin-top: 12px;
+}
+
+/*-----Col4------*/
+
+.download-link {
+  background-color: #f87b28;
+  border-radius: 10px;
+  width: 300px;
+}
+.contact_icon img{
+  margin-top: 20px;
+  margin-left: 20px;
+  margin-right: 20px;
+}
+.download_Hp {
+  padding-top: 8px;
+
+}
+.download_Hp p{
+  color: white;
+}
+
+/*=====================  Below ==================*/
+.below {
+  border-top: 1px solid #b6b6b5;
+  background-color: #222;
+  color: #b6b6b5;
+  width: 100%;
+  padding-bottom: 10px;
+
+}
+.below-Hp p{
+  font-size: 16px;
+}
+.below-Hp {
+  align-items:  center;
+  padding-left: 40px;
+  justify-content: center;
+}
+
+
+/*====================================================*/
+/*===================.Mandalay_page ===================*/
+
+.Mandalay_page{
+background: linear-gradient(to right, #fc8c41, #f79b5e, #f87b28);
+
+}
+
+.light-gray-card {
+    background-color: #ffffff; /* မီးခိုးဖျော့နောက်ခံ */
+    border: none; /* အနားလိုရင် ဖျော့ဖျော့ */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* shadow နေရာလေး */
+    border-radius: 15px; /* အနားကွေးမှု */
+    overflow: hidden; /* image ကို round border နဲ့ ချိတ်ထားဖို့ */
+}
+.light-gray-card .short-img{
+  border-radius: 15px;
+}
+
+.price {
+    font-weight: bold;
+    color: #333;
+    font-size: 1rem;
+}
+.bestsellingbtn{
+  border-radius: 15px;
+}
+
+/* -------------- FeedBack-------------- */
+.courseMain h1 {
+    padding-bottom: 15px;
+}
+.courserow {
+    display: flex;
+    overflow-x: auto; /* enables horizontal scroll */
+    gap: 20px;
+    scroll-snap-type: x mandatory; /* optional: makes scroll snap into place */
+    -webkit-overflow-scrolling: touch; /* smoother scroll on mobile */
+    margin-top: 13px;
+    scrollbar-width:1px ;
+    scrollbar-width: thin; /* For Firefox */
+    scrollbar-color: white transparent; /* For Firefox */
+}
+
+.course-col {
+    flex: 0 0 calc(110% / 3 ); /* 3 columns visible */
+    background-color: #f2f2f2;
+    border-radius: 8px;
+    scroll-snap-align: start; /* optional for smooth snapping */
+    box-shadow: 0 2px 5px rgba(255, 255, 255, 0.1);
+    min-width: calc(110% / 3 ); /* needed for consistent width */   
+}
+.course-col img {
+    width: 100%;
+    height: 100%;
+    border-radius: 15px;
+}
+.sub-col {
+    display: flex;
+}
+
+/* ===============Food moving link=================== */
+
+
+/*--===================== Our Categories ==================--*/
+.short-img {
+    width: 100%;       /* card width အပြည့်အဝ */
+    height: 110px;     /* လိုချင်တဲ့ အမြင့် */
+    object-fit: cover; /* image ကို crop မဖြစ်စေဘဲ fit လုပ်ရန် */
+}
+
+.bestsellingbtn {
+    border-color: white;
+    background-color: #fa921e;
+}
+.bestsellingbtn:hover {
+    border-color: white;
+    background-color:  #2d2d2d;
+}
+
+.middle {
+    margin-top: 50px;
+    text-align: center;
+}
+.card-body {
+    text-align: left;
+}
